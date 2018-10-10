@@ -18,11 +18,11 @@ Prepare the following directory structure which contains SQL scripts to build a 
 
 Example directory structure can be found [here](https://github.com/xhafan/databasebuilder/tree/master/src/DatabaseScriptsExample).
 
-The `ChangeScripts` directory contains SQL change scripts, each script representing a database version. These scripts usually modify the database structure - create, modify or delete tables, create indexes, etc. The first script should create `Version` table, [SQL server example](https://github.com/xhafan/databasebuilder/blob/master/src/DatabaseScriptsExample/ChangeScripts/1.0.0.1.sql). The built database will have version (table `Version`) updated to the highest change script version. Only scripts with a higher version are applied when building an existing database.
+The `ChangeScripts` directory contains SQL change scripts, each script representing a database version. These scripts usually modify the database structure - create, modify or delete tables, create indexes, etc. The first script should create `Version` table, [SQL server example](https://github.com/xhafan/databasebuilder/blob/master/src/DatabaseScriptsExample/ChangeScripts/1.0.0.1.sql). The built database will have the version (table `Version`) updated to the highest change script version. Only scripts with a higher version are applied when building an existing database.
 
 The database version number has the following structure: Major.Minor.Revision.ScriptNumber
 
-The `ReRunnableScripts` directory contains other SQL scripts which are executed every time when building a database. These scripts are meant to create database objects (e.g. database views, stored procedures, etc.), it's a good practice to conditionally drop the object first, and then create it, [SQL server example](https://github.com/xhafan/databasebuilder/blob/master/src/DatabaseScriptsExample/ReRunnableScripts/01-Views/0010-SomeDto.sql).  
+The `ReRunnableScripts` directory contains other SQL scripts which are executed every time when building a database. These scripts are meant to create database objects (e.g. database views, stored procedures, etc.). It's a good practice to conditionally drop the object first, and then create it, [SQL server example](https://github.com/xhafan/databasebuilder/blob/master/src/DatabaseScriptsExample/ReRunnableScripts/01-Views/0010-SomeDto.sql).  
 
 Once you have your scripts directory and an empty database or an existing database ready, you can build the database. SQL server example:
 
