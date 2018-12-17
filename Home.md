@@ -1,4 +1,4 @@
-DatabaseBuilder is .NET library to build a versioned database from sql script files in a directory structure.
+DatabaseBuilder is .NET library to build a versioned database from SQL script files in a directory structure.
 
 Prepare the following directory structure which contains SQL scripts to build a versioned database: 
     
