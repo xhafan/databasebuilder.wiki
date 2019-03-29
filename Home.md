@@ -41,7 +41,8 @@ Example of usage with all constructor parameters and different database connecti
         versionTableName: "Version", // optional parameter
         changeScriptsDirectoryName: "ChangeScripts", // optional parameter
         reRunnableScriptsDirectoryName: "ReRunnableScripts", // optional parameter
-        sqlScriptFileExtension: ".sql" // optional parameter
+        sqlScriptFileExtension: ".sql", // optional parameter
+        logAction: loggedMessage => { /* custom logging code */ } // optional parameter
         );
     builderOfDatabase.BuildDatabase("path to a directory with sql scripts");
 ```
